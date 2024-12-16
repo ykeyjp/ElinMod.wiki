@@ -1,5 +1,5 @@
 ドキュメント
 ===
 
-- [YK Framework](./YKFramework.md)
+- [[YK Framework|YKFramework]]
 
