@@ -1,1 +1,5 @@
-Welcome to the ElinMod wiki!
+ドキュメント
+===
+
+- [YK Framework](./YKFramework.md)
+
